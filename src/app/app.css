@@ -1,0 +1,15 @@
+table th, table td {
+  vertical-align: middle;
+}
+
+.form-control, select {
+  border-radius: 0.35rem;
+}
+
+.btn {
+  font-weight: 500;
+}
+
+.bg-light {
+  background-color: #f8f9fa !important;
+}
